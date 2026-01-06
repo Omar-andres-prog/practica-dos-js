@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Usuarios</h2>
+        <input type="text" id="buscador" placeholder="Buscar usuario">
+        <table id="tablaUsuarios">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Apellido</th>
+                    <th>Email</th>
+                    <th>Sexo</th>
+                    <th>Telefono</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+        
+        <div id="zonaEditar" style="display:none;">
+            <h3>Editar usuario</h3>
+            <form id="formEditar">
+                <input type="hidden" id="editId">
+                <label>Nombre</label><br>
+                <input type="text" id="editNombre"><br><br>
+                <label>Apellidos</label><br>
+                <input type="text" id="editApellidos"><br><br>
+                <label>Email</label><br>
+                <input type="email" id="editEmail"><br><br>
+                <label>Teléfono</label><br>
+                <input type="text" id="editTelefono"><br><br>
+                <label>Sexo</label><br>
+                <input type="text" id="editSexo"><br><br>
+                <button type="button" onclick="guardarCambios()">Guardar</button>
+        
+            </form>
+
+
+        </div>
+    </div>
+
+<script src="js/tabla.js"></script>
+<script src="js/nav.js"></script>
+
+</body>
+</html>
